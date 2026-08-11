@@ -1,0 +1,46 @@
+body {
+    font-family: $fuente;
+    margin: 0;
+}
+
+h1 {
+    font-size: 64px;
+    color: $texto-oscuro;
+}
+
+h2 {
+    font-size: 38px;
+    color: $texto-oscuro;
+}
+
+h3 {
+    font-size: 28px;
+    color: $texto-oscuro;
+}
+
+h4 {
+    font-size: 20px;
+    color: $texto-gris;
+}
+
+h5 {
+    font-size: 64px;
+    color: $texto-negro;
+}
+
+p {
+    font-size: 16px;
+    color: $texto-gris;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+
